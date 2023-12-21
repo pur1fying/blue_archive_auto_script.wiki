@@ -1,65 +1,63 @@
 # Blue Archive Auto Script
 ![Python](https://img.shields.io/badge/-Python-000000?style=flat&logo=python)
 
-baas，一个带GUI的蔚蓝档案（支持国服），为屏幕分辨率为1280x720 运行的场景而设计 最终目的是接管一切蔚蓝档案任务 实现完全自动化
+baas, a GUI-based Blue Archive script designed for running on screens with a resolution of 1280x720. The ultimate goal is to take over all Blue Archive tasks and achieve full automation.
 
-baas 是一款免费开源软件，地址：https://github.com/pur1fying/blue_archive_auto_script
+baas is a free and open-source software, available at: [https://github.com/pur1fying/blue_archive_auto_script](https://github.com/pur1fying/blue_archive_auto_script)
 
 GUI support, thanks **[@キラメイ Kiramei](https://github.com/Kiramei)** 
 
-GUI预览图：
+GUI preview:
 ![gui](https://github.com/pur1fying/blue_archive_auto_script/blob/master/ui.png)
 
-## 功能 Features
+## Features
 
-- **咖啡厅** 邀请券可选择指定学生 咖啡厅摸头 咖啡厅奖励
-- **商店** 支持基物品商店16个商品自动购买 以及竞技场商店13个商品自动购买
-- **收获**：每日小组体力 邮箱 竞技场每日领奖 总力战累计积分领奖 每日任务领奖
-- **体力清理**：可指定任意主线关卡(普通困难) 特别委托 扫荡任意次数 
-- **竞技场** 清理到没有竞技场挑战券为止
-- **制造** 可选择制造物品优先级 制造次数 (确保加速券充足)
-- **momo talk** 自动完成所有未结束对话 完成剧情 领取青辉石
-- **总力战** 清空总力战挑战券并领取奖励
+- **Cafeteria**: Select specified students for invitation tickets, pat their heads in the cafeteria, and receive cafeteria rewards.
+- **Shop**: Automatically purchase 16 items from the general goods store and 13 items from the arena shop.
+- **Harvest**: Daily group stamina, mailbox, daily arena rewards, total power battle cumulative score rewards, and daily mission rewards.
+- **Stamina Cleanup**: Specify any main story stage (normal or hard) or special commission for sweeping any number of times.
+- **Arena**: Clean up until there are no more arena challenge tickets.
+- **Manufacturing**: Select manufacturing item priority and the number of times to manufacture (make sure there are enough acceleration tickets).
+- **Momo Talk**: Automatically complete all ongoing dialogues, complete the story, and receive Blue Crystals.
+- **Total Power Battle**: Clear total power battle challenge tickets and receive rewards.
 
-#### 突出特性：
+#### Key Features:
 
-- **异常检测**：baas有大量监测机制来降低非法操作的影响 但无法完全避免人为操作的影响 确保你选择任务的选项是合法的 并在运行期间不要点击屏幕
-- **在低配电脑上运行也不会出现问题** 处理器速度低的电脑可以手动调小截图速度 增长运行时间
+- **Exception Detection**: baas has a lot of monitoring mechanisms to reduce the impact of illegal operations, but it cannot completely avoid the impact of human operations. Make sure the options you choose for tasks are valid and do not click on the screen during runtime.
+- **No Issues on Low-End Computers**: Computers with low processor speeds can manually adjust the screenshot speed to increase the runtime.
 
-## 安装 Installation 
-  
-  **请先确保电脑中已安装完Git！**
-  解压Release或交流群中的下载包，双击`BlueArchiveAutoScript.exe`安装环境，请耐心等待。
-  安装完成后，BAAS 的ui界面将自动启动。
+## Installation
 
-## 如何使用
-一些关键的参数
-- **模拟器尺寸须为1280x720**
-- **服务器：官服/b服   (国际服正在开发)**
-- **连接安卓模拟器：请设置端口号(雷电模拟器：5555),(mumu模拟器:7555),(模拟器多开请自行查询对应端口号)**
-- **截图间隔：0.5s (CPU性能高)  /  1s - 2s(CPU性能较低)**
-    BAAS运行时 CPU占用率高，如果想要降低CPU占用率，可以提供GPU加速版本
-## 如何上报bug How to Report Bugs
-在提问题之前至少花费 5 分钟来思考和准备，才会有人花费他的 5 分钟来帮助你。
+**Simply double-click on `BlueArchiveAutoScript.exe` to install the environment and wait patiently.**\
+**After the installation is complete, the BAAS UI interface will automatically launch.**
 
-在提问题前，请先。
-检查 BAAS 的更新，确认使用的是最新版。
-阅读qq群内的FAQ
-如果是非预期的行为，请提供非预期行为发生时UI界面的日志,模拟器截图或视频。
-如果是程序崩溃/异常终止,请提供出错error.log文件，在根目录下。
+## How to Use
+Some key parameters:
+- **Emulator size must be 1280x720**
+- **Server: Official Server/B Server (International Server under development)**
+- **Connect to Android Emulator: Please set the port number (LDPlayer: 5555), (Mumu Emulator: 7555), (For multi-instance emulators, please check the corresponding port number)**
+- **Screenshot Interval: 0.5s (High CPU Performance) / 1s - 2s (Low CPU Performance)**
+  BAAS has high CPU usage during runtime. If you want to reduce CPU usage, a GPU-accelerated version is available.
 
-## 已知问题 Known Issues
+## How to Report Bugs
+Take at least 5 minutes to think and prepare before asking a question, as someone else will spend their 5 minutes helping you.
 
-- **ocr中文文字识别精度尚可,但不是特别高**
-- **ioERROR** 截图太快导致 降低截图速度 （>=0.5s为合适）
-- **短时间连续的点击操作 模拟器卡顿的情况下会被识别为未被点到**
+Before submitting a question, please:
+- Check for updates to BAAS and make sure you are using the latest version.
+- Read the FAQ in the QQ group.
+- If it is unexpected behavior, provide the log of the UI interface when the unexpected behavior occurred, emulator screenshots, or videos.
+- If the program crashes or terminates abnormally, provide the error.log file located in the root directory.
 
-## 联系我们 Contact Us
+## Known Issues
+- **OCR Chinese character recognition accuracy is acceptable but not particularly high.**
+- **ioERROR**: Decrease the screenshot speed to avoid issues (>=0.5s is recommended).
+- **Continuous clicking operations in a short time may be recognized as unclicked when the emulator lags.**
 
-- QQ群：658302636 （有开发意向请加作者 Email pur1fying at 2274916027@qq.com）
+## Contact Us
+- QQ Group: 658302636 (If you have development intentions, please add the author's email pur1fying at 2274916027@qq.com)
 
-## 未来目标 Future Goals
-- **学生党，痛苦喵，大家一起来开源喵**
-- **加入自动推图 自动过剧情模块**
-- **完善异常检测机制**
-- **训练一个高精度ocr模型**
+## Future Goals
+- **Let's open source together for the Blue Archive community.**
+- **Add automatic farming and automatic storyline progression modules.**
+- **Improve exception detection mechanisms.**
+- **Train a high-accuracy OCR model.**
