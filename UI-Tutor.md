@@ -1,7 +1,7 @@
 > Hello, I'm Kiramei, the ui collaborator of this project. \
 > In this part, I'll show you how the ui works and give you some tips of the ui developments.
 
-## The whole process
+## The Whole Process
 
 We define our entry of the gui in `window.py`. Configuration check is here to run. We define the window structureas components and views, where views are `homeview`, `switchview` and `settingview` and components are defined as widgets to support the features. The file will bring many ui to the frontend for user to use. Here, I again thanks the original ui framework developer [@zhiyiYo](https://github.com/zhiyiYo), who developed the framework [PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets).
 
