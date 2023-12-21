@@ -1,0 +1,1 @@
+Mainly Powered by pur1fying(script work) and Kiramei(ui work).
