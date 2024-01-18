@@ -7,6 +7,8 @@ baas is a free and open-source software, available at: [https://github.com/pur1f
 
 GUI support, thanks **[@キラメイ Kiramei](https://github.com/Kiramei)** 
 
+GUI Framework support, thanks *[@zhiyiYo](https://github.com/zhiyiYo)*
+
 GUI preview:
 ![gui](https://github.com/pur1fying/blue_archive_auto_script/blob/master/ui.png)
 
